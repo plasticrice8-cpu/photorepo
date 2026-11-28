@@ -9,6 +9,6 @@ Available for individuals, couples, families and more.
 
 Sessions and locations are to be arranged via enquiry - specific requests are considered upon approval. 
 
-Local bookings open in Clarks Beach. 
+Local bookings are open in Clarks Beach. 
 
-For bookings, pricing and enquiries, please contact me. 
+Please contact me for bookings, pricing and enquiries. 
