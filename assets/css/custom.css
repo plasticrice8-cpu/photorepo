@@ -153,3 +153,12 @@ element.style {
     max-width: 100%;
   }
 }
+
+/* remove auto-crop to 3:2 aspect ratio */
+.card>img,
+.card figure>img {
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  width: 100%;
+  height: auto;
+}
