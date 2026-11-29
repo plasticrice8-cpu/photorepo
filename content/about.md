@@ -13,4 +13,4 @@ Sessions and locations are to be arranged via enquiry - specific requests are co
 
 Local bookings are open in Clarks Beach. 
 
-Please contact me for bookings, pricing and enquiries. 
+Please [contact](/contact/) me for bookings, pricing and enquiries.
