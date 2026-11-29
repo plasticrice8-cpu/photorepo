@@ -2,6 +2,8 @@
 title: "About Me"
 ---
 
+<img src="/about-photo.jpg" alt="Oliver Yee" style="max-width: 1200px; width: 100%; margin-bottom: 24px;">
+
 Hi, I'm Oliver. 
 
 Photographer based in Franklin, New Zealand, offering portrait photography, headshots and individual sessions. 
