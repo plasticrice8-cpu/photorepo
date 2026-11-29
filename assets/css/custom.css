@@ -165,3 +165,7 @@ element.style {
   width: auto;
   margin: 0 auto;
 }
+
+.card figure {
+  background-color: transparent !important;
+}
