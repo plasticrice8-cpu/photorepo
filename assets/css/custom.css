@@ -161,4 +161,7 @@ element.style {
   object-fit: contain !important;
   width: 100%;
   height: auto;
+  max-height: 80vh;
+  width: auto;
+  margin: 0 auto;
 }
